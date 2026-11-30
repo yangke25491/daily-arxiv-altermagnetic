@@ -5,12 +5,34 @@ title: 交错磁论文
 
 # 凝聚态物理-交错磁(Altermagnetic)相关论文
 
-> 检索时间范围：**2026-10-30 至 2026-11-29**
-> 数据检索到 **17** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-10-31 至 2026-11-30**
+> 数据检索到 **19** 篇相关论文，按提交时间降序排列
 
 ---
 
-## 1. Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe
+## 1. Gradient Quantum Matter at Frustrated Interfaces
+
+- **提交日期**：2026-11-26
+- **作者**：Kaize Wang, Sophie Rodehutskors, Philip J. W. Moll, Jörg Schmalian
+- **arXiv链接**：[http://arxiv.org/abs/2611.36575v1](http://arxiv.org/abs/2611.36575v1)
+
+### 摘要
+We develop a theoretical framework for using controlled strain gradients to create interfaces at which the frustration between competing electronic states stabilizes order absent from the surrounding bulk. While uniform strain often selects between symmetry-related electronic states, strain gradients with a sign-changing strain field force an interpolation between them within a single crystal. When strain couples to a bilinear of a multi-component order parameter, the interpolation between strain-selected domains can activate additional ordering channels near the strain-neutral plane. For stripe magnetism, we obtain localized double-Q textures with charge-order or spin-vorticity order, depending on the relative spin orientation. For two-component nematic superconductors, the two-dimensional interface can spontaneously break time-reversal symmetry while both bulk domains remain time-reversal symmetric. We identify distinct mechanisms in tetragonal and trigonal crystals, including a separate interfacial axial-ordering transition in the trigonal case. Piezomagnetic coupling extends the same principle to altermagnets, where a magnetic field converts the strain profile into a conjugate field for magnetic order. These results establish the concept of gradient quantum matter, in which bending-induced strain gradients create two-dimensional interfaces that support new states of two-dimensional order.
+
+---
+
+## 2. Altermagnetic spin splitting across the Slater-Mott crossover
+
+- **提交日期**：2026-11-25
+- **作者**：Philipp Werner, Francesco Petocchi, Sayed Ali Akbar Ghorashi
+- **arXiv链接**：[http://arxiv.org/abs/2611.35336v1](http://arxiv.org/abs/2611.35336v1)
+
+### 摘要
+Momentum-dependent spin splitting distinguishes altermagnets from conventional collinear antiferromagnets, yet many candidate materials host strong electronic correlations. Clarifying how this splitting evolves as interactions reshape the electronic structure is essential to connect the underlying magnetic order with spectroscopic measurements. Employing Hartree-Fock theory and dynamical mean-field theory (DMFT), we systematically trace the spin-resolved spectral functions of a $g$-wave altermagnetic Hubbard model across the Slater-Mott crossover and under finite electron doping. At half filling, the DMFT spin splitting reaches a maximum at intermediate coupling and shrinks at stronger interactions, even though the staggered magnetic moment approaches saturation. This nonmonotonic behavior reflects the competition between increasing spin-sublattice locking and dynamical band renormalization. At strong coupling, electron doping rapidly screens the low-frequency exchange field, and the splitting decreases approximately in proportion to the ordered moment, in sharp contrast to the Hartree-Fock prediction, where it remains close to saturation. The single-particle spectra display a pronounced redistribution of spectral weight between the two spin branches and into a ladder of spin-polaron sidebands, while at strong coupling the first moments of the removal spectra closely track the Hartree-Fock dispersions. We show that the unequal weights of the two spin branches originate from the frequency dependence of the local self-energy near the gap edge. Our findings demonstrate that the magnitude of the ordered altermagnetic moment alone does not govern the energy splittings and spectral intensities of the quasiparticles.
+
+---
+
+## 3. Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe
 
 - **提交日期**：2026-11-24
 - **作者**：Do Hoon Kiem, Parul R. Raghuvanshi, David S. Parker, Lucas Lindsay, Valentino R. Cooper, Tom Berlijn
@@ -21,7 +43,7 @@ Metallic altermagnets are promising for spintronics, but most altermagnets are i
 
 ---
 
-## 2. Spin Hamiltonian, magnetic anisotropy and excitation spectrum in altermagnetic $α$-MnTe from first principles
+## 4. Spin Hamiltonian, magnetic anisotropy and excitation spectrum in altermagnetic $α$-MnTe from first principles
 
 - **提交日期**：2026-11-23
 - **作者**：Matteo Costa, Dario Fiore Mosca, Cesare Franchini, Leonid V. Pourovskii
@@ -32,7 +54,7 @@ The hexagonal altermagnet $α$-MnTe combines a near-room-temperature collinear o
 
 ---
 
-## 3. Competing magnetic correlations in the square-lattice Hubbard model with spin-dependent nearest-neighbor and next-nearest-neighbor hopping
+## 5. Competing magnetic correlations in the square-lattice Hubbard model with spin-dependent nearest-neighbor and next-nearest-neighbor hopping
 
 - **提交日期**：2026-11-21
 - **作者**：Rana Imran Mushtaq, Ji Liu, Yinlong Li, Wing Chi Yu, Xiaosen Yang, Ho-Kin Tang
@@ -43,7 +65,7 @@ Altermagnets have spin-split bands without net magnetization. The splitting can 
 
 ---
 
-## 4. Growth and anisotropic directional dependent transport properties of Altermagnetic CrSb
+## 6. Growth and anisotropic directional dependent transport properties of Altermagnetic CrSb
 
 - **提交日期**：2026-11-20
 - **作者**：Resham Babu Regmi, Hari Bhandari, Sk Jamaluddin, Abhijeet Nayak, Ashok Chaudhary, Mohamed El Gazzah, Alex T. Sheardy, Maksym Zhukovskyi, Allen G. Oliver, Nirmal J. Ghimire
@@ -54,7 +76,7 @@ CrSb is a metallic altermagnet exhibiting large momentum-dependent spin splittin
 
 ---
 
-## 5. Impact of spin fluctuations on spectral functions and transport in a model altermagnet
+## 7. Impact of spin fluctuations on spectral functions and transport in a model altermagnet
 
 - **提交日期**：2026-11-19
 - **作者**：Sourav Chakraborty, Manoranjan Kumar, Arun Paramekanti
@@ -65,7 +87,7 @@ Understanding spin dependent transport in altermagnets is important for incorpor
 
 ---
 
-## 6. Surface-bulk magnetic dichotomy in intercalated transition metal dichalcogenides
+## 8. Surface-bulk magnetic dichotomy in intercalated transition metal dichalcogenides
 
 - **提交日期**：2026-11-15
 - **作者**：Ke Liao, Wenxin Li, Kelly Dai, Ariel Mazor, Shan Wu, Yu He, Tianyu Zhu
@@ -76,7 +98,7 @@ Magnetically intercalated transition metal dichalcogenides are layered materials
 
 ---
 
-## 7. Spectroscopic evidence for unconventional surface magnetism in the Kondo insulator FeSb${}\_2$
+## 9. Spectroscopic evidence for unconventional surface magnetism in the Kondo insulator FeSb${}\_2$
 
 - **提交日期**：2026-11-15
 - **作者**：Ke-Jun Xu, Erin E. Fleck Jonathan A. Sobota, Nhat Huy M. Tran, Shuyi Li, Youzhe Chen, Soonsang Huh, Takeshi Kondo, Makoto Hashimoto, Dong-Hui Lu, Zhi-Xun Shen, Dung-Hai Lee, Chunjing Jia, Robert J. Birgeneau
@@ -87,7 +109,7 @@ Kondo insulators have a non-magnetic bulk due to many-body screening of local mo
 
 ---
 
-## 8. Controlled Magnon Chirality and Its Reversal by Anisotropy in Altermagnetic FeF${}\_2$
+## 10. Controlled Magnon Chirality and Its Reversal by Anisotropy in Altermagnetic FeF${}\_2$
 
 - **提交日期**：2026-11-13
 - **作者**：E. M. Smith, V. O. Garlea, D. Lederman, J. M. Tranquada, I. A. Zaliznyak, J. Sears
@@ -98,7 +120,7 @@ In altermagnets, the exchange symmetry of two mutually compensating magnetic sub
 
 ---
 
-## 9. Narrow-Band Magnetism Allowed by Quantum Geometry: Altermagnetism and Beyond
+## 11. Narrow-Band Magnetism Allowed by Quantum Geometry: Altermagnetism and Beyond
 
 - **提交日期**：2026-11-12
 - **作者**：Minxuan Wang, Pei-Han Lin, Yang Ge, Jiabin Yu
@@ -109,7 +131,7 @@ Quantum geometry plays a central role in shaping correlated phases in narrow ban
 
 ---
 
-## 10. Noise-Protected Superconducting Qudits from Higher-Harmonic Josephson Junctions
+## 12. Noise-Protected Superconducting Qudits from Higher-Harmonic Josephson Junctions
 
 - **提交日期**：2026-11-12
 - **作者**：Hamed Vakili
@@ -120,7 +142,7 @@ Qudits, which generalize qubits to $d$ levels, store more information per circui
 
 ---
 
-## 11. Kitaev Exchange and Altermagnetism in the Double Perovskite Sr${}\_2$CoTeO${}\_6$: An Ab Initio Study
+## 13. Kitaev Exchange and Altermagnetism in the Double Perovskite Sr${}\_2$CoTeO${}\_6$: An Ab Initio Study
 
 - **提交日期**：2026-11-11
 - **作者**：Alexey V. Ushakov, Sergey V. Streltsov
@@ -131,7 +153,7 @@ The Co$^{2+}$-based double perovskite Sr${}\_2$CoTeO${}\_6$ attracts attention d
 
 ---
 
-## 12. Higher-order topology induced by altermagnetism in quasicrystals
+## 14. Higher-order topology induced by altermagnetism in quasicrystals
 
 - **提交日期**：2026-11-11
 - **作者**：Xingmin Huo, Xingchuan Zhu, Xingyu Ma, Shiping Feng, Huaiming Guo
@@ -142,7 +164,7 @@ Altermagnetism (AM), a novel magnetic phase featuring zero net magnetization and
 
 ---
 
-## 13. Hidden interfacial magnetism in RuO${}\_2$ heterostructures revealed by a superconducting spin switch
+## 15. Hidden interfacial magnetism in RuO${}\_2$ heterostructures revealed by a superconducting spin switch
 
 - **提交日期**：2026-11-10
 - **作者**：Tetsuma Mandokoro, Hisakazu Matsuki, Shutaro Karube, Rodrigo de las Heras, Andrei Mazanik, Akihiro Yamada, Fugo Tokoro, Susumu Hirata, Ryusuke Hisatomi, Yoichi Shiota, Vitaly N. Golovach, F. Sebastian Bergeret, Teruo Ono
@@ -153,7 +175,7 @@ RuO${}\_2$, once the flagship altermagnetic candidate, is now believed to be non
 
 ---
 
-## 14. Majorana corner modes and tunable braiding in an altermagnet-superconductor heterostructure
+## 16. Majorana corner modes and tunable braiding in an altermagnet-superconductor heterostructure
 
 - **提交日期**：2026-11-05
 - **作者**：Yingli Gao, Kai Zhang, Ling-Zheng Meng, Junpeng Hou, Ning Li, Ya-Jie Wu
@@ -164,7 +186,7 @@ Zeeman fields are usually required for realizing and manipulating Majorana corne
 
 ---
 
-## 15. LaQX: A JAX Toolkit for Neural Quantum State Simulations of Lattice Quantum Many-Body Models
+## 17. LaQX: A JAX Toolkit for Neural Quantum State Simulations of Lattice Quantum Many-Body Models
 
 - **提交日期**：2026-11-03
 - **作者**：Yuntian Gu, Chaohui Fan, Ruichen Li, Haoxiang Chen, Weizhong Fu, Yixiao Chen, Dingshun Lv, Weiluo Ren, Tao Xiang, Liwei Wang, Mingpu Qin, Xiang Li
@@ -175,7 +197,7 @@ Neural quantum states provide accurate variational representations for interacti
 
 ---
 
-## 16. Resolving magnetic order and dynamics with polarized neutron scattering: a practical guide to longitudinal polarization analysis
+## 18. Resolving magnetic order and dynamics with polarized neutron scattering: a practical guide to longitudinal polarization analysis
 
 - **提交日期**：2026-11-02
 - **作者**：Sijie Xu, Pengcheng Dai
@@ -186,7 +208,7 @@ Neutron scattering provides microscopic information on magnetic order and spin d
 
 ---
 
-## 17. X-ray magnetic circular dichroism in altermagnets: insights from symmetry
+## 19. X-ray magnetic circular dichroism in altermagnets: insights from symmetry
 
 - **提交日期**：2026-10-31
 - **作者**：Hana Schiff, Ishmam Nihal, John Vinson, Robin Msiska, Judit Romhányi, David Lederman, Christoph Klewe, Sujoy Roy, Eric E. Fullerton
