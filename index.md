@@ -5,8 +5,8 @@ title: 交错磁论文
 
 # 凝聚态物理-交错磁(Altermagnetic)相关论文
 
-> 检索时间范围：**2026-10-31 至 2026-11-30**
-> 数据检索到 **19** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-01 至 2026-12-01**
+> 数据检索到 **18** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -80,7 +80,7 @@ CrSb is a metallic altermagnet exhibiting large momentum-dependent spin splittin
 
 - **提交日期**：2026-11-19
 - **作者**：Sourav Chakraborty, Manoranjan Kumar, Arun Paramekanti
-- **arXiv链接**：[http://arxiv.org/abs/2611.26725v1](http://arxiv.org/abs/2611.26725v1)
+- **arXiv链接**：[http://arxiv.org/abs/2611.26725v2](http://arxiv.org/abs/2611.26725v2)
 
 ### 摘要
 Understanding spin dependent transport in altermagnets is important for incorporating them in next generation spintronic technologies. Motivated by the discovery of altermagnetism in strongly correlated quantum materials, we explore this physics in the checkerboard lattice Hubbard model using a fermion Monte Carlo approach which tracks the full spatial dependence of spin fluctuations as a function of temperature. We present results for the evolution of the spin-dependent single particle spectral functions and transport as we go from the ordered ground state into the high temperature disordered paramagnetic phase. Our results could be tested in future spin-selective angle-resolved photoemission spectroscopy (ARPES) and spin transport experiments in candidate altermagnets realized in solid state quantum materials or in proposed ultracold atomic systems.
@@ -205,17 +205,6 @@ Neural quantum states provide accurate variational representations for interacti
 
 ### 摘要
 Neutron scattering provides microscopic information on magnetic order and spin dynamics. Most experiments, however, use unpolarized neutrons and do not fully exploit the information carried by the neutron spin. Longitudinal polarization analysis (LPA), established in the pioneering work of Moon, Riste, and Koehler at Oak Ridge National Laboratory in the late 1960s, separates magnetic and nonmagnetic scattering contributions through their different effects on the neutron spin. In this review, we illustrate how LPA can distinguish weak magnetic scattering from nonmagnetic contributions, constrain small moment components, and resolve the spin-space anisotropy of magnetic excitations. We introduce the formalism connecting measured polarization channels to magnetic quantities and discuss scattering geometry, crystallographic projections, and corrections for finite polarization. Our aim is to provide a practical guide for neutron scatterers using LPA to determine magnetic structures and characterize spin excitations in quantum materials. We conclude with opportunities in altermagnets, unconventional superconductors, and kagome magnets.
-
----
-
-## 19. X-ray magnetic circular dichroism in altermagnets: insights from symmetry
-
-- **提交日期**：2026-10-31
-- **作者**：Hana Schiff, Ishmam Nihal, John Vinson, Robin Msiska, Judit Romhányi, David Lederman, Christoph Klewe, Sujoy Roy, Eric E. Fullerton
-- **arXiv链接**：[http://arxiv.org/abs/2611.00622v1](http://arxiv.org/abs/2611.00622v1)
-
-### 摘要
-Altermagnets are a unique subset of antiferromagnets possessing ferromagnet-like responses that are odd in the Néel vector, making X-ray magnetic circular dichroism (XMCD) a natural probe of ground state altermagnetic order. Because the relativistic ingredient of XMCD at the $L$-edge is supplied predominantly by core-level spin--orbit coupling (SOC), the dichroic signal can reflect the non-relativistic order of the valence electrons. Here we develop a complete symmetry framework for XMCD in altermagnets (AMs) preserving the crystalline unit cell. We tabulate the symmetry-allowed optical Hall vector, anisotropic magnetic dipole (AMD), and underlying octupolar components for all magnetic point groups, thereby identifying the experimental geometries that maximize the XMCD signal. We show that only twelve magnetic point groups, none with a rotation axis of order three or higher, are compatible with both altermagnetism and finite XMCD. By extending the Landau theory of collinear AMs, we connect these relativistic constraints to the spin--orbit-free order. We show that the AMD is forced to vanish at zero valence SOC in conventional antiferromagnets, and that every AM sublattice structure allows the Hall vector and AMD at linear or cubic order in the Néel vector; whether the resulting XMCD is nonzero depends on the Néel vector orientation at finite SOC. The Landau theory thus fixes the Néel-vector dependence of the XMCD for all AM candidates, and separates $d$-wave AMs, whose signal is inherited from a non-relativistic AMD, from $g$- and $i$-wave AMs, whose signal requires valence SOC or core--valence multiplet effects. We illustrate these predictions with first-principles Bethe--Salpeter calculations of $L$-edge XMCD for five representative altermagnetic materials and one conventional antiferromagnet.
 
 ---
 
