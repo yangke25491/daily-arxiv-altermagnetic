@@ -5,12 +5,56 @@ title: 交错磁论文
 
 # 凝聚态物理-交错磁(Altermagnetic)相关论文
 
-> 检索时间范围：**2026-11-09 至 2026-12-09**
-> 数据检索到 **25** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-10 至 2026-12-10**
+> 数据检索到 **28** 篇相关论文，按提交时间降序排列
 
 ---
 
-## 1. Altermagnetic Spin Splitting and Anomalous Hall Responses in Rare-Earth hexagonal antimonides
+## 1. Magnetocrystalline anisotropy and Néel vector reorientation driven by first-order spin-orbit splitting in p-type altermagnetic $α$-MnTe
+
+- **提交日期**：2026-12-09
+- **作者**：Oleg Rubel, Marine Balanant, Xavier Rocquefelte
+- **arXiv链接**：[http://arxiv.org/abs/2612.15045v1](http://arxiv.org/abs/2612.15045v1)
+
+### 摘要
+$α$-MnTe is an altermagnet with a small spontaneous anomalous Hall conductivity, and hole doping has been proposed as a way to enhance it. Li doping, however, turns the Néel vector from the basal plane to the $c$ axis, where symmetry forbids the anomalous Hall effect. We show that this reorientation comes from the first-order spin-orbit splitting of the degenerate top of the valence band at the $A$ point. When the Néel vector turns to the $c$ axis, the valence band edge rises by 0.25 eV. Li on Mn sites acts as an acceptor that shifts the Fermi energy rigidly into the valence band, and each hole lowers the energy of this orientation by up to the same amount, enough to turn the Néel vector already at a few $10^{19}$ cm$^{-3}$. Symmetry arguments show that, by the same mechanism, doping an insulating compensated collinear magnet whose band edge is an orbital doublet protected by a rotation axis of order three or higher favours a Néel vector along this axis, where the anomalous Hall effect is forbidden.
+
+---
+
+## 2. Altermagnetic Fermi superfluids at the BEC-BCS crossover
+
+- **提交日期**：2026-12-09
+- **作者**：Xia-Ji Liu, Hui Hu
+- **arXiv链接**：[http://arxiv.org/abs/2612.14704v1](http://arxiv.org/abs/2612.14704v1)
+
+### 摘要
+We investigate the zero-temperature phase diagram of a two-dimensional $s$-wave Fermi superfluid with $d$-wave altermagnetic spin splitting across the BEC-BCS crossover, using Gaussian pair-fluctuation theory beyond mean-field. We predict a remarkably broad stability window for the inhomogeneous Fulde-Ferrell-Larkin-Ovchinnikov (FFLO) superfluid, which emerges beyond a critical altermagnetic coupling $λ\_{c}$ and extends from the BCS regime into the crossover region. The instability of the uniform superfluid is driven by two distinct mechanisms: quasiparticle gap closing on the BCS side and softening of a finite-momentum roton minimum in the Goldstone-mode dispersion near the crossover. Both are unified by the Landau criterion, according to which the critical superfluid velocity vanishes at $λ\_{c}$ through either fermionic or collective excitations. At weak attraction, the FFLO phase terminates at a second critical coupling $λ\_{\mathrm{FFLO}}$, beyond which the system becomes normal. Remarkably, for sufficiently strong altermagnetic coupling, a re-entrant FFLO phase emerges, enclosing a pocket of normal state on the BCS side. We further show that altermagnetism substantially reshapes the equation of state, with modest effects in the BCS regime but pronounced changes near unitarity and on the BEC side, where the effective mass of composite bosons is enhanced.
+
+---
+
+## 3. Chirality-selective boundary modes of topological altermagnons in a Su--Schrieffer--Heeger square lattice
+
+- **提交日期**：2026-12-09
+- **作者**：Changhyeok Kim, Kyoung-Min Kim, Hee Chul Park
+- **arXiv链接**：[http://arxiv.org/abs/2612.14666v1](http://arxiv.org/abs/2612.14666v1)
+
+### 摘要
+Magnons in altermagnets, or ``altermagnons,'' have chirality-split bands, so that magnons of a chosen chirality can be selected. For topological boundary modes to share this advantage, the boundary must be chirality-selective, hosting a single chirality at each energy. Here we realize topological altermagnons by introducing a two-dimensional Su--Schrieffer--Heeger dimerization into a square-lattice altermagnet, and determine which of their boundaries are chirality-selective. The dimerization tunes the sign and magnitude of the $d$-wave magnon splitting and, when the intercell exchange dominates and the bulk is gapped, yields a topological phase in which each chirality sector forms an obstructed atomic limit with in-gap edge and corner modes. Edges and corners facing the lattice diagonals can be chirality-selective, whereas those aligned with the lattice axes are forced by symmetry to host both chiralities. Invariants that ignore chirality, such as the second Stiefel--Whitney number, miss this phase, so that chirality-resolved invariants are required to diagnose it.
+
+---
+
+## 4. Triplet Pairing in an Altermagnetic Hubbard Model for Ultracold Atoms
+
+- **提交日期**：2026-12-09
+- **作者**：Tao Cheng, Wei-Jian Liang, Jian-Jian Miao, Wei-Qiang Chen
+- **arXiv链接**：[http://arxiv.org/abs/2612.14288v1](http://arxiv.org/abs/2612.14288v1)
+
+### 摘要
+We study pairing in an altermagnetic Hubbard model proposed for ultracold atoms within the random-phase approximation. We find that diagonal-bond spin-triplet p-wave pairing dominates over singlet pairing in a finite parameter regime. This competition is governed by Fermi-surface evolution: as the α pockets shrink toward the Lifshitz transition, the dominant wave vector of the magnetic response shifts toward Γ in the folded Brillouin zone, increasing the relative importance of small-momentum altermagnetic fluctuations. Near the magnetic instability, these fluctuations favor triplet pairing. The leading triplet channel belongs to the two-dimensional Eu representation, which supports two topologically distinct candidate configurations: a chiral state with |C\_tot| = 6 and a helical state with a nontrivial Z\_2 invariant in class DIII, ν\_DIII = 1. Our results establish Fermi-surface evolution as a means to control pairing and point to topological triplet superfluidity in ultracold atoms.
+
+---
+
+## 5. Altermagnetic Spin Splitting and Anomalous Hall Responses in Rare-Earth hexagonal antimonides
 
 - **提交日期**：2026-12-08
 - **作者**：Chanchal K. Barman, Alessio Filippetti, Fabio Bernardini
@@ -21,7 +65,7 @@ We propose the little explored class of hexagonal rare-earth antimonides as pote
 
 ---
 
-## 2. Néel-vector control of Majorana edge modes and transport in altermagnet-superconductor hybrids
+## 6. Néel-vector control of Majorana edge modes and transport in altermagnet-superconductor hybrids
 
 - **提交日期**：2026-12-07
 - **作者**：Dawid Bugajewski, Tomasz Dietl, Jakub Tworzydło
@@ -32,7 +76,7 @@ Altermagnet-superconductor hybrids are promising platforms for realizing Majoran
 
 ---
 
-## 3. Weak ferromagnetism in altermagnets with hexagonal structure
+## 7. Weak ferromagnetism in altermagnets with hexagonal structure
 
 - **提交日期**：2026-12-07
 - **作者**：Vladimir P. Mineev
@@ -43,7 +87,7 @@ The problem of arising of weak ferromagnetic state in altermagnetic materials is
 
 ---
 
-## 4. Topological defects in altermagnets in three dimensions
+## 8. Topological defects in altermagnets in three dimensions
 
 - **提交日期**：2026-12-04
 - **作者**：Ishaan U. Patel, Jeffrey C. Y. Teo
@@ -54,7 +98,7 @@ We classify topological defects in the classical Landau theory of continuous nem
 
 ---
 
-## 5. Spin-Split Weyl States, Multiband Anisotropic Magnetotransport, and Intrinsic Spin Hall Effect in Polar Antiferromagnetic GdGaSi
+## 9. Spin-Split Weyl States, Multiband Anisotropic Magnetotransport, and Intrinsic Spin Hall Effect in Polar Antiferromagnetic GdGaSi
 
 - **提交日期**：2026-12-03
 - **作者**：Manikantha Panda, Prabuddha Kant Mishra, Sonali S. Pradhan, Haribrahma Singh, Rie Y. Umetsu, Ashok Kumar Ganguli, V. Kanchana, Tapas Paramanik
@@ -65,7 +109,7 @@ Altermagnetic quantum materials offer a fertile platform for coupling broken sym
 
 ---
 
-## 6. Altermagnetically ordered vortex cores in superconductors
+## 10. Altermagnetically ordered vortex cores in superconductors
 
 - **提交日期**：2026-12-03
 - **作者**：Madhuparna Karmakar
@@ -76,7 +120,7 @@ We show that a dynamical (self-consistently determined), Ising-like Néel field 
 
 ---
 
-## 7. Octupolar magneto-optics of altermagnets: Spin conservation, spin-orbit coupling, and surfaces
+## 11. Octupolar magneto-optics of altermagnets: Spin conservation, spin-orbit coupling, and surfaces
 
 - **提交日期**：2026-12-02
 - **作者**：Shun Zhou, Fangwei Han, Qi Zhang, Shen V. Chong
@@ -87,7 +131,7 @@ The spin-splitter conductivity $Δσ$, the difference between the conductivities
 
 ---
 
-## 8. Optopiezo-anomalous Hall effect: Diagnosing altermagnets
+## 12. Optopiezo-anomalous Hall effect: Diagnosing altermagnets
 
 - **提交日期**：2026-12-01
 - **作者**：Mohsen Yarmohammadi, James K. Freericks, Jairo Sinova
@@ -98,7 +142,7 @@ Beyond ARPES, distinguishing a two-dimensional $d$-wave altermagnet from a colli
 
 ---
 
-## 9. From symmetry-preserving spin fluctuations to altermagnetism-breaking magnetic order
+## 13. From symmetry-preserving spin fluctuations to altermagnetism-breaking magnetic order
 
 - **提交日期**：2026-12-01
 - **作者**：Evgeny A. Stepanov
@@ -109,7 +153,7 @@ Altermagnetism is a collinear magnetic state characterized by momentum-dependent
 
 ---
 
-## 10. Gradient Quantum Matter at Frustrated Interfaces
+## 14. Gradient Quantum Matter at Frustrated Interfaces
 
 - **提交日期**：2026-11-26
 - **作者**：Kaize Wang, Sophie Rodehutskors, Philip J. W. Moll, Jörg Schmalian
@@ -120,7 +164,7 @@ We develop a theoretical framework for using controlled strain gradients to crea
 
 ---
 
-## 11. Altermagnetic spin splitting across the Slater-Mott crossover
+## 15. Altermagnetic spin splitting across the Slater-Mott crossover
 
 - **提交日期**：2026-11-25
 - **作者**：Philipp Werner, Francesco Petocchi, Sayed Ali Akbar Ghorashi
@@ -131,7 +175,7 @@ Momentum-dependent spin splitting distinguishes altermagnets from conventional c
 
 ---
 
-## 12. Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe
+## 16. Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe
 
 - **提交日期**：2026-11-24
 - **作者**：Do Hoon Kiem, Parul R. Raghuvanshi, David S. Parker, Lucas Lindsay, Valentino R. Cooper, Tom Berlijn
@@ -142,7 +186,7 @@ Metallic altermagnets are promising for spintronics, but most altermagnets are i
 
 ---
 
-## 13. Spin Hamiltonian, magnetic anisotropy and excitation spectrum in altermagnetic $α$-MnTe from first principles
+## 17. Spin Hamiltonian, magnetic anisotropy and excitation spectrum in altermagnetic $α$-MnTe from first principles
 
 - **提交日期**：2026-11-23
 - **作者**：Matteo Costa, Dario Fiore Mosca, Cesare Franchini, Leonid V. Pourovskii
@@ -153,7 +197,7 @@ The hexagonal altermagnet $α$-MnTe combines a near-room-temperature collinear o
 
 ---
 
-## 14. Competing magnetic correlations in the square-lattice Hubbard model with spin-dependent nearest-neighbor and next-nearest-neighbor hopping
+## 18. Competing magnetic correlations in the square-lattice Hubbard model with spin-dependent nearest-neighbor and next-nearest-neighbor hopping
 
 - **提交日期**：2026-11-21
 - **作者**：Rana Imran Mushtaq, Ji Liu, Yinlong Li, Wing Chi Yu, Xiaosen Yang, Ho-Kin Tang
@@ -164,7 +208,7 @@ Altermagnets have spin-split bands without net magnetization. The splitting can 
 
 ---
 
-## 15. Growth and anisotropic directional dependent transport properties of Altermagnetic CrSb
+## 19. Growth and anisotropic directional dependent transport properties of Altermagnetic CrSb
 
 - **提交日期**：2026-11-20
 - **作者**：Resham Babu Regmi, Hari Bhandari, Sk Jamaluddin, Abhijeet Nayak, Ashok Chaudhary, Mohamed El Gazzah, Alex T. Sheardy, Maksym Zhukovskyi, Allen G. Oliver, Nirmal J. Ghimire
@@ -175,7 +219,7 @@ CrSb is a metallic altermagnet exhibiting large momentum-dependent spin splittin
 
 ---
 
-## 16. Impact of spin fluctuations on spectral functions and transport in a model altermagnet
+## 20. Impact of spin fluctuations on spectral functions and transport in a model altermagnet
 
 - **提交日期**：2026-11-19
 - **作者**：Sourav Chakraborty, Manoranjan Kumar, Arun Paramekanti
@@ -186,7 +230,7 @@ Understanding spin dependent transport in altermagnets is important for incorpor
 
 ---
 
-## 17. Surface-bulk magnetic dichotomy in intercalated transition metal dichalcogenides
+## 21. Surface-bulk magnetic dichotomy in intercalated transition metal dichalcogenides
 
 - **提交日期**：2026-11-15
 - **作者**：Ke Liao, Wenxin Li, Kelly Dai, Ariel Mazor, Shan Wu, Yu He, Tianyu Zhu
@@ -197,7 +241,7 @@ Magnetically intercalated transition metal dichalcogenides are layered materials
 
 ---
 
-## 18. Spectroscopic evidence for unconventional surface magnetism in the Kondo insulator FeSb${}\_2$
+## 22. Spectroscopic evidence for unconventional surface magnetism in the Kondo insulator FeSb${}\_2$
 
 - **提交日期**：2026-11-15
 - **作者**：Ke-Jun Xu, Erin E. Fleck Jonathan A. Sobota, Nhat Huy M. Tran, Shuyi Li, Youzhe Chen, Soonsang Huh, Takeshi Kondo, Makoto Hashimoto, Dong-Hui Lu, Zhi-Xun Shen, Dung-Hai Lee, Chunjing Jia, Robert J. Birgeneau
@@ -208,7 +252,7 @@ Kondo insulators have a non-magnetic bulk due to many-body screening of local mo
 
 ---
 
-## 19. Controlled Magnon Chirality and Its Reversal by Anisotropy in Altermagnetic FeF${}\_2$
+## 23. Controlled Magnon Chirality and Its Reversal by Anisotropy in Altermagnetic FeF${}\_2$
 
 - **提交日期**：2026-11-13
 - **作者**：E. M. Smith, V. O. Garlea, D. Lederman, J. M. Tranquada, I. A. Zaliznyak, J. Sears
@@ -219,7 +263,7 @@ In altermagnets, the exchange symmetry of two mutually compensating magnetic sub
 
 ---
 
-## 20. Narrow-Band Magnetism Allowed by Quantum Geometry: Altermagnetism and Beyond
+## 24. Narrow-Band Magnetism Allowed by Quantum Geometry: Altermagnetism and Beyond
 
 - **提交日期**：2026-11-12
 - **作者**：Minxuan Wang, Pei-Han Lin, Yang Ge, Jiabin Yu
@@ -230,7 +274,7 @@ Quantum geometry plays a central role in shaping correlated phases in narrow ban
 
 ---
 
-## 21. Noise-Protected Superconducting Qudits from Higher-Harmonic Josephson Junctions
+## 25. Noise-Protected Superconducting Qudits from Higher-Harmonic Josephson Junctions
 
 - **提交日期**：2026-11-12
 - **作者**：Hamed Vakili
@@ -241,7 +285,7 @@ Qudits, which generalize qubits to $d$ levels, store more information per circui
 
 ---
 
-## 22. Kitaev Exchange and Altermagnetism in the Double Perovskite Sr${}\_2$CoTeO${}\_6$: An Ab Initio Study
+## 26. Kitaev Exchange and Altermagnetism in the Double Perovskite Sr${}\_2$CoTeO${}\_6$: An Ab Initio Study
 
 - **提交日期**：2026-11-11
 - **作者**：Alexey V. Ushakov, Sergey V. Streltsov
@@ -252,7 +296,7 @@ The Co$^{2+}$-based double perovskite Sr${}\_2$CoTeO${}\_6$ attracts attention d
 
 ---
 
-## 23. Higher-order topology induced by altermagnetism in quasicrystals
+## 27. Higher-order topology induced by altermagnetism in quasicrystals
 
 - **提交日期**：2026-11-11
 - **作者**：Xingmin Huo, Xingchuan Zhu, Xingyu Ma, Shiping Feng, Huaiming Guo
@@ -263,7 +307,7 @@ Altermagnetism (AM), a novel magnetic phase featuring zero net magnetization and
 
 ---
 
-## 24. Hidden interfacial magnetism in RuO${}\_2$ heterostructures revealed by a superconducting spin switch
+## 28. Hidden interfacial magnetism in RuO${}\_2$ heterostructures revealed by a superconducting spin switch
 
 - **提交日期**：2026-11-10
 - **作者**：Tetsuma Mandokoro, Hisakazu Matsuki, Shutaro Karube, Rodrigo de las Heras, Andrei Mazanik, Akihiro Yamada, Fugo Tokoro, Susumu Hirata, Ryusuke Hisatomi, Yoichi Shiota, Vitaly N. Golovach, F. Sebastian Bergeret, Teruo Ono
@@ -271,17 +315,6 @@ Altermagnetism (AM), a novel magnetic phase featuring zero net magnetization and
 
 ### 摘要
 RuO${}\_2$, once the flagship altermagnetic candidate, is now believed to be nonmagnetic in the bulk, yet weak, static and spatially inhomogeneous magnetism emerges at its surfaces and interfaces. Where this magnetism resides, what stabilises it, and whether it is connected to these states remain open questions. Here we address these questions at the Nb/RuO${}\_2$ interface using a superconducting spin switch. A GdN/Nb/RuO${}\_2$ trilayer allows interfacial exchange-field alignment to tune the superconducting transition temperature of Nb, probing interfacial magnetism inaccessible to conventional magnetometry. The switch reveals a hidden magnetic subsystem, which we attribute to a thin RuO${}\_x$ redox layer formed as Nb scavenges oxygen from RuO${}\_2$. This layer behaves as a weak and magnetically hard ferromagnet with vacancy-induced anisotropy. Furthermore, supercurrent amplifies the switching efficiency, making the probe sensitivity tunable in situ. Superconducting spin switches thus emerge as a quantitative low-temperature probe of hidden magnetism at buried interfaces.
-
----
-
-## 25. Is the Spin Splitting in Altermagnets Really Different from That in Ferromagnets?
-
-- **提交日期**：2026-11-09
-- **作者**：Joo Yull Rhee
-- **arXiv链接**：[http://arxiv.org/abs/2612.09988v1](http://arxiv.org/abs/2612.09988v1)
-
-### 摘要
-Altermagnets have zero net moment, yet their bands show a momentum-dependent spin splitting. It is generally believed that this splitting is the lifting of a spin degeneracy. We show that it is not. Using a sublattice polarization that separates the two meanings of ``spin splitting,'' we find in \ce\{KRu4O8\}, \ce\{RuO2\}, \ce\{MnF2\}, and \ce\{MnTe\} that the spin-up and spin-down states at a given momentum come from different magnetic sublattices. The only true spin splitting is the same-site exchange splitting. It grows linearly with the local moment and has the same form as in a ferromagnet. The altermagnetic splitting is the energy difference between the bands of the two sublattices. This difference already exists in the nonmagnetic phase, where it is set by the anisotropy of the two sublattice environments. The exchange only attaches opposite spin labels to the two bands, and the splitting does not grow with the exchange beyond this anisotropy. The altermagnetic spin splitting is therefore not a new kind of spin splitting, and its size can be anticipated from a nonmagnetic calculation.
 
 ---
 
