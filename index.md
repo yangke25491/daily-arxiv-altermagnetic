@@ -5,8 +5,8 @@ title: 交错磁论文
 
 # 凝聚态物理-交错磁(Altermagnetic)相关论文
 
-> 检索时间范围：**2026-11-10 至 2026-12-10**
-> 数据检索到 **28** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-11 至 2026-12-11**
+> 数据检索到 **27** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -304,17 +304,6 @@ The Co$^{2+}$-based double perovskite Sr${}\_2$CoTeO${}\_6$ attracts attention d
 
 ### 摘要
 Altermagnetism (AM), a novel magnetic phase featuring zero net magnetization and momentum-dependent spin splitting, provides a compelling platform for exploring exotic quantum phenomena. While recent studies have extended the concept of AM to quasicrystals, the momentum-dependent spin splitting in the absence of translational symmetry remains inadequately understood. Here, we investigate the emergence of higher-order topological phases (HOTPs) in Thue-Morse and Ammann-Beenker quasicrystals, driven by the coupling between $d$-wave quasicrystal AM orders and a two-dimensional topological insulator. We reveal that the $d\_{x^2-y^2}$-wave AM exhibits a ferromagnetism-like aspect in opening edge gaps and inducing zero-energy higher-order topological corner states. In contrast, conventional antiferromagnetic and $d\_{xy}$-wave AM configurations are unable to induce the higher-order topological gaps. These findings highlight the pivotal role of altermagnetic symmetry and its alignment with lattice corners in the realization of HOTPs and establish that the emergence of HOTPs can serve as a signature for identifying altermagnetic orders in aperiodic systems.
-
----
-
-## 28. Hidden interfacial magnetism in RuO${}\_2$ heterostructures revealed by a superconducting spin switch
-
-- **提交日期**：2026-11-10
-- **作者**：Tetsuma Mandokoro, Hisakazu Matsuki, Shutaro Karube, Rodrigo de las Heras, Andrei Mazanik, Akihiro Yamada, Fugo Tokoro, Susumu Hirata, Ryusuke Hisatomi, Yoichi Shiota, Vitaly N. Golovach, F. Sebastian Bergeret, Teruo Ono
-- **arXiv链接**：[http://arxiv.org/abs/2611.13579v1](http://arxiv.org/abs/2611.13579v1)
-
-### 摘要
-RuO${}\_2$, once the flagship altermagnetic candidate, is now believed to be nonmagnetic in the bulk, yet weak, static and spatially inhomogeneous magnetism emerges at its surfaces and interfaces. Where this magnetism resides, what stabilises it, and whether it is connected to these states remain open questions. Here we address these questions at the Nb/RuO${}\_2$ interface using a superconducting spin switch. A GdN/Nb/RuO${}\_2$ trilayer allows interfacial exchange-field alignment to tune the superconducting transition temperature of Nb, probing interfacial magnetism inaccessible to conventional magnetometry. The switch reveals a hidden magnetic subsystem, which we attribute to a thin RuO${}\_x$ redox layer formed as Nb scavenges oxygen from RuO${}\_2$. This layer behaves as a weak and magnetically hard ferromagnet with vacancy-induced anisotropy. Furthermore, supercurrent amplifies the switching efficiency, making the probe sensitivity tunable in situ. Superconducting spin switches thus emerge as a quantitative low-temperature probe of hidden magnetism at buried interfaces.
 
 ---
 
