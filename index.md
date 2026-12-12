@@ -5,8 +5,8 @@ title: 交错磁论文
 
 # 凝聚态物理-交错磁(Altermagnetic)相关论文
 
-> 检索时间范围：**2026-11-11 至 2026-12-11**
-> 数据检索到 **27** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-12 至 2026-12-12**
+> 数据检索到 **25** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -282,28 +282,6 @@ Quantum geometry plays a central role in shaping correlated phases in narrow ban
 
 ### 摘要
 Qudits, which generalize qubits to $d$ levels, store more information per circuit element than qubits. As with qubits, however, their sensitivity to noise must be overcome before they can be used for fault-tolerant quantum computing. Here we show that, by exploiting the second harmonic of the current--phase relation, a superconducting loop of three Josephson junctions can host qutrits strongly protected against relaxation, while dephasing limits their coherence. When the second harmonic is positive, a simple loop with a small asymmetry between the junctions provides a tunable, symmetry-protected qutrit. When it is negative, a protected qutrit can be realized by adding a small symmetry-breaking term, such as a weak Josephson diode effect. The two designs involve different trade-offs: the first has an exact charge selection rule, whereas the second is nearly insensitive to charge noise and its quasiparticle errors can be corrected. The preferable choice therefore depends on the materials used. Both require a sizable second harmonic to begin with, and we identify altermagnetic Josephson junctions as a candidate platform. Finally, microscopic calculations show that a gate voltage selects the sign of the second harmonic in these junctions, although gate-voltage noise then becomes the leading source of dephasing. These findings establish the sign of the second harmonic as a design principle for protected superconducting qudits.
-
----
-
-## 26. Kitaev Exchange and Altermagnetism in the Double Perovskite Sr${}\_2$CoTeO${}\_6$: An Ab Initio Study
-
-- **提交日期**：2026-11-11
-- **作者**：Alexey V. Ushakov, Sergey V. Streltsov
-- **arXiv链接**：[http://arxiv.org/abs/2611.15152v2](http://arxiv.org/abs/2611.15152v2)
-
-### 摘要
-The Co$^{2+}$-based double perovskite Sr${}\_2$CoTeO${}\_6$ attracts attention due to its nontrivial magnetic properties. Ab initio density functional theory calculations reveal a substantial ferromagnetic Kitaev exchange $|K|\sim J/3$ between nearest neighbors that, combined with the face-centered cubic lattice, leads to pronounced exchange frustration and places Sr${}\_2$CoTeO${}\_6$ among Kitaev materials with moderate Kitaev interaction strength. In addition, Sr${}\_2$CoTeO${}\_6$ is found to be altermagnetic with a sizable non-relativistic spin splitting, which can give rise to a transverse piezomagnetic effect and a nontrivial magneto-optical response.
-
----
-
-## 27. Higher-order topology induced by altermagnetism in quasicrystals
-
-- **提交日期**：2026-11-11
-- **作者**：Xingmin Huo, Xingchuan Zhu, Xingyu Ma, Shiping Feng, Huaiming Guo
-- **arXiv链接**：[http://arxiv.org/abs/2611.15139v1](http://arxiv.org/abs/2611.15139v1)
-
-### 摘要
-Altermagnetism (AM), a novel magnetic phase featuring zero net magnetization and momentum-dependent spin splitting, provides a compelling platform for exploring exotic quantum phenomena. While recent studies have extended the concept of AM to quasicrystals, the momentum-dependent spin splitting in the absence of translational symmetry remains inadequately understood. Here, we investigate the emergence of higher-order topological phases (HOTPs) in Thue-Morse and Ammann-Beenker quasicrystals, driven by the coupling between $d$-wave quasicrystal AM orders and a two-dimensional topological insulator. We reveal that the $d\_{x^2-y^2}$-wave AM exhibits a ferromagnetism-like aspect in opening edge gaps and inducing zero-energy higher-order topological corner states. In contrast, conventional antiferromagnetic and $d\_{xy}$-wave AM configurations are unable to induce the higher-order topological gaps. These findings highlight the pivotal role of altermagnetic symmetry and its alignment with lattice corners in the realization of HOTPs and establish that the emergence of HOTPs can serve as a signature for identifying altermagnetic orders in aperiodic systems.
 
 ---
 
