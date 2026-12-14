@@ -5,8 +5,8 @@ title: 交错磁论文
 
 # 凝聚态物理-交错磁(Altermagnetic)相关论文
 
-> 检索时间范围：**2026-11-12 至 2026-12-12**
-> 数据检索到 **25** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-14 至 2026-12-14**
+> 数据检索到 **22** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -249,39 +249,6 @@ Magnetically intercalated transition metal dichalcogenides are layered materials
 
 ### 摘要
 Kondo insulators have a non-magnetic bulk due to many-body screening of local moment by conduction electrons. However, the surface of these systems has reduced density of itinerant electrons and may experience a Kondo breakdown, leading to recovery of non-zero local moments and possible magnetic order. Here we use angle-resolved photoemission spectroscopy to investigate the (010) surface of a $d$-$p$ electron Kondo insulator FeSb${}\_2$, which is predicted to host a bulk $d$-wave altermagnetic state in the absence of Kondo screening. We find anisotropic splitting on the surface states with a maximum in the $k\_z$ direction and a minimum in the $k\_x$ direction. The splitting is apparently suppressed with increasing temperature or with Te doping, suggesting that the splitting arises from a magnetic order rather than Rashba effects. Considering the proximity of the bulk to a $d$-wave altermagnetic state and considering the symmetry of the crystal on the surface, we postulate that our observations may be consistent with an emergent surface altermagnetic order. Such an unconventional 2-dimensional magnetic order naturally hosted on an insulating, non-magnet bulk substrate may offer a promising platform for versatile applications.
-
----
-
-## 23. Controlled Magnon Chirality and Its Reversal by Anisotropy in Altermagnetic FeF${}\_2$
-
-- **提交日期**：2026-11-13
-- **作者**：E. M. Smith, V. O. Garlea, D. Lederman, J. M. Tranquada, I. A. Zaliznyak, J. Sears
-- **arXiv链接**：[http://arxiv.org/abs/2611.18182v1](http://arxiv.org/abs/2611.18182v1)
-
-### 摘要
-In altermagnets, the exchange symmetry of two mutually compensating magnetic sublattices permits spin-polarized electronic bands and chirality-split magnon bands. Because these effects have opposite signs in domains related by time reversal, magnetic-domain control is essential for their observation and utilization. Using half-polarized neutron diffraction, we demonstrate that we can control magnetic domain imbalance in a single crystal of FeF${}\_2$ by field cooling, and we relate this response to the established piezomagnetism in this material. Our half-polarized inelastic neutron scattering measurements directly resolve the altermagnetic splitting of chiral magnon bands. Strikingly, we observe a clear reversal of chirality near $\mathbf{Q}=(0.5,0.5,1)$, where the altermagnetic exchange splitting vanishes and no chirality is expected in a nonrelativistic exchange model. This reversal of the chirality is well explained by the presence of a transverse component of the single-ion anisotropy tensor, which rotates between Fe sublattices related by the crystal's altermagnetic $4\_2$ screw symmetry. These results allow us to resolve fine features of the spin Hamiltonian for FeF${}\_2$ and show how symmetry-governed relativistic anisotropy can reshape altermagnetic spin dynamics, as well as providing an avenue for control of magnetic domains and the net chiral response.
-
----
-
-## 24. Narrow-Band Magnetism Allowed by Quantum Geometry: Altermagnetism and Beyond
-
-- **提交日期**：2026-11-12
-- **作者**：Minxuan Wang, Pei-Han Lin, Yang Ge, Jiabin Yu
-- **arXiv链接**：[http://arxiv.org/abs/2611.17414v1](http://arxiv.org/abs/2611.17414v1)
-
-### 摘要
-Quantum geometry plays a central role in shaping correlated phases in narrow bands, yet its influence on the competition between distinct magnetic orders, especially the emergence of altermagnetism, remains largely unexplored. To address this question, we study the quadrupole insulator model with strictly onsite generalized Hubbard-Kanamori interactions, in which both Néel antiferromagnetism and altermagnetism are symmetry-permitted. Depending on the parameters, the isolated narrow lowest band of the model can either be obstructed atomic with strong quantum geometry or trivial atomic with weak quantum geometry, while the dispersion is identical in the two cases. By partially filling the lowest band, our Hartree-Fock calculations show only conventional ferromagnetic phases for the weak quantum geometric case, while we find two collinear altermagnetic phases, as well as nematic phases, for the strong quantum geometric case. Such a dramatic difference can be understood by the distinct characters of the projected interaction: the projected interactions acquire sizable longer-range channels only for the strong quantum geometric case, while they are dominated by the on-site Hubbard channel in the weak quantum geometric case. These results establish the essential role of quantum geometry for altermagnetism to emerge from interacting narrow bands where crystalline symmetries cannot sufficiently constrain the magnetic order.
-
----
-
-## 25. Noise-Protected Superconducting Qudits from Higher-Harmonic Josephson Junctions
-
-- **提交日期**：2026-11-12
-- **作者**：Hamed Vakili
-- **arXiv链接**：[http://arxiv.org/abs/2611.16563v1](http://arxiv.org/abs/2611.16563v1)
-
-### 摘要
-Qudits, which generalize qubits to $d$ levels, store more information per circuit element than qubits. As with qubits, however, their sensitivity to noise must be overcome before they can be used for fault-tolerant quantum computing. Here we show that, by exploiting the second harmonic of the current--phase relation, a superconducting loop of three Josephson junctions can host qutrits strongly protected against relaxation, while dephasing limits their coherence. When the second harmonic is positive, a simple loop with a small asymmetry between the junctions provides a tunable, symmetry-protected qutrit. When it is negative, a protected qutrit can be realized by adding a small symmetry-breaking term, such as a weak Josephson diode effect. The two designs involve different trade-offs: the first has an exact charge selection rule, whereas the second is nearly insensitive to charge noise and its quasiparticle errors can be corrected. The preferable choice therefore depends on the materials used. Both require a sizable second harmonic to begin with, and we identify altermagnetic Josephson junctions as a candidate platform. Finally, microscopic calculations show that a gate voltage selects the sign of the second harmonic in these junctions, although gate-voltage noise then becomes the leading source of dephasing. These findings establish the sign of the second harmonic as a design principle for protected superconducting qudits.
 
 ---
 
