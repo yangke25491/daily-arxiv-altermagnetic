@@ -5,8 +5,8 @@ title: 交错磁论文
 
 # 凝聚态物理-交错磁(Altermagnetic)相关论文
 
-> 检索时间范围：**2026-11-21 至 2026-12-21**
-> 数据检索到 **29** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-22 至 2026-12-22**
+> 数据检索到 **28** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -315,17 +315,6 @@ Metallic altermagnets are promising for spintronics, but most altermagnets are i
 
 ### 摘要
 The hexagonal altermagnet $α$-MnTe combines a near-room-temperature collinear order with a strongly spin-split electronic structure, yet the microscopic origin of its easy-plane anisotropy, its zone-center magnon gap and its anomalously large magnetostriction have remained unexplained. We derive the complete low-energy magnetic Hamiltonian of $α$-MnTe from first principles, combining density functional theory and dynamical mean-field theory with a force-theorem evaluation of the full anisotropic intersite exchange, single-ion terms and classical dipolar couplings. The isotropic exchange, including the altermagnetic splitting of the tenth-neighbor coupling, agrees with inelastic neutron scattering data. Contrary to the common single-ion picture, we find that the easy-plane anisotropy and the magnon gap at $Γ$ are governed by classical dipole-dipole interactions, which enhance the zone-center magnon splitting threefold leading to quantitative agreement with experiment, while the Dzyaloshinskii-Moriya term is irrelevant despite its size. The same Hamiltonian reproduces the chiral magnon splitting along antinodal directions, mirroring the electronic spin splitting, and quantitatively accounts for the giant magnetovolume coupling of $α$-MnTe through the volume dependence of superexchange.
-
----
-
-## 29. Competing magnetic correlations in the square-lattice Hubbard model with spin-dependent nearest-neighbor and next-nearest-neighbor hopping
-
-- **提交日期**：2026-11-21
-- **作者**：Rana Imran Mushtaq, Ji Liu, Yinlong Li, Wing Chi Yu, Xiaosen Yang, Ho-Kin Tang
-- **arXiv链接**：[http://arxiv.org/abs/2611.28593v1](http://arxiv.org/abs/2611.28593v1)
-
-### 摘要
-Altermagnets have spin-split bands without net magnetization. The splitting can come from a spin-dependent nearest-neighbor (NN) hopping anisotropy $t\_A$ or from a spin-dependent next-nearest-neighbor (NNN) hopping $t'$. Both change sign under a $90^\circ$ rotation and are present together when the lattice has no mirror planes, yet they have so far been studied only separately. Here we study the two-dimensional square-lattice Hubbard model with both $t\_A$ and $t'$, using constrained-path quantum Monte Carlo at $U=4t$ and scanning the electron filling $n$, $t\_A$ and $t'$. We find four types of magnetic correlations: Néel, stripe, diagonal, and spiral spin-density-wave. The phase diagram depends on both hoppings together. Diagonal correlations require finite $t\_A$ and are suppressed by $t'$. Stripe correlations appear only once $t'$ is large enough to overcome the diagonal tendency set by $t\_A$. Néel correlations survive at large $t\_A$ and large $t'$, where the NNN model alone gives stripe or spiral correlations. The noninteracting susceptibility matches the dominant wavevector at small $t'$, but not the Néel correlations at $t'\geq0.3$, which come from the interaction. Finite-size scaling with three lattice sizes is consistent with long-range order only near half filling; at the stripe, spiral and diagonal points we tested, the structure factor per site extrapolates to zero. The joint behavior persists up to $U=6t$.
 
 ---
 
