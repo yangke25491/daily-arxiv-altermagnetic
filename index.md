@@ -5,8 +5,8 @@ title: 交错磁论文
 
 # 凝聚态物理-交错磁(Altermagnetic)相关论文
 
-> 检索时间范围：**2026-11-25 至 2026-12-25**
-> 数据检索到 **33** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-26 至 2026-12-26**
+> 数据检索到 **32** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -359,17 +359,6 @@ Altermagnetism is a collinear magnetic state characterized by momentum-dependent
 
 ### 摘要
 We develop a theoretical framework for using controlled strain gradients to create interfaces at which the frustration between competing electronic states stabilizes order absent from the surrounding bulk. While uniform strain often selects between symmetry-related electronic states, strain gradients with a sign-changing strain field force an interpolation between them within a single crystal. When strain couples to a bilinear of a multi-component order parameter, the interpolation between strain-selected domains can activate additional ordering channels near the strain-neutral plane. For stripe magnetism, we obtain localized double-Q textures with charge-order or spin-vorticity order, depending on the relative spin orientation. For two-component nematic superconductors, the two-dimensional interface can spontaneously break time-reversal symmetry while both bulk domains remain time-reversal symmetric. We identify distinct mechanisms in tetragonal and trigonal crystals, including a separate interfacial axial-ordering transition in the trigonal case. Piezomagnetic coupling extends the same principle to altermagnets, where a magnetic field converts the strain profile into a conjugate field for magnetic order. These results establish the concept of gradient quantum matter, in which bending-induced strain gradients create two-dimensional interfaces that support new states of two-dimensional order.
-
----
-
-## 33. Altermagnetic spin splitting across the Slater-Mott crossover
-
-- **提交日期**：2026-11-25
-- **作者**：Philipp Werner, Francesco Petocchi, Sayed Ali Akbar Ghorashi
-- **arXiv链接**：[http://arxiv.org/abs/2611.35336v1](http://arxiv.org/abs/2611.35336v1)
-
-### 摘要
-Momentum-dependent spin splitting distinguishes altermagnets from conventional collinear antiferromagnets, yet many candidate materials host strong electronic correlations. Clarifying how this splitting evolves as interactions reshape the electronic structure is essential to connect the underlying magnetic order with spectroscopic measurements. Employing Hartree-Fock theory and dynamical mean-field theory (DMFT), we systematically trace the spin-resolved spectral functions of a $g$-wave altermagnetic Hubbard model across the Slater-Mott crossover and under finite electron doping. At half filling, the DMFT spin splitting reaches a maximum at intermediate coupling and shrinks at stronger interactions, even though the staggered magnetic moment approaches saturation. This nonmonotonic behavior reflects the competition between increasing spin-sublattice locking and dynamical band renormalization. At strong coupling, electron doping rapidly screens the low-frequency exchange field, and the splitting decreases approximately in proportion to the ordered moment, in sharp contrast to the Hartree-Fock prediction, where it remains close to saturation. The single-particle spectra display a pronounced redistribution of spectral weight between the two spin branches and into a ladder of spin-polaron sidebands, while at strong coupling the first moments of the removal spectra closely track the Hartree-Fock dispersions. We show that the unequal weights of the two spin branches originate from the frequency dependence of the local self-energy near the gap edge. Our findings demonstrate that the magnitude of the ordered altermagnetic moment alone does not govern the energy splittings and spectral intensities of the quasiparticles.
 
 ---
 
