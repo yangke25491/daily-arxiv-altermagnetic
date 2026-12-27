@@ -5,8 +5,8 @@ title: 交错磁论文
 
 # 凝聚态物理-交错磁(Altermagnetic)相关论文
 
-> 检索时间范围：**2026-11-26 至 2026-12-26**
-> 数据检索到 **32** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-11-27 至 2026-12-27**
+> 数据检索到 **31** 篇相关论文，按提交时间降序排列
 
 ---
 
@@ -348,17 +348,6 @@ Beyond ARPES, distinguishing a two-dimensional $d$-wave altermagnet from a colli
 
 ### 摘要
 Altermagnetism is a collinear magnetic state characterized by momentum-dependent spin splitting in the electronic spectral function, protected by a specific spin-group symmetry. Since Coulomb interactions preserve this symmetry, electronic correlations are generally expected to renormalize altermagnetic states rather than destroy them. Here, we demonstrate that nonlocal correlations can nevertheless destabilize altermagnetic order. In the minimal two-orbital Hubbard model proposed to realize interaction-driven altermagnetism, we find strong incommensurate magnetic fluctuations with orbital-dependent wave vectors along orthogonal crystallographic directions. These fluctuations strongly reshape the spectral function while preserving altermagnetic symmetry in the paramagnetic phase. Upon cooling, the fluctuations drive a spin-density-wave instability, accompanied by a reversal of the local interorbital spin correlations from weakly antiferromagnetic to strongly ferromagnetic. The resulting parallel spin alignment between the orbitals is incompatible with the interorbital spin compensation underlying altermagnetism. Remarkably, this mechanism is realized even in the absence of Hund's exchange, which conventionally favors parallel spins between orbitals, demonstrating that nonlocal correlations alone can favor competing magnetic order destabilizing altermagnetism.
-
----
-
-## 32. Gradient Quantum Matter at Frustrated Interfaces
-
-- **提交日期**：2026-11-26
-- **作者**：Kaize Wang, Sophie Rodehutskors, Philip J. W. Moll, Jörg Schmalian
-- **arXiv链接**：[http://arxiv.org/abs/2611.36575v1](http://arxiv.org/abs/2611.36575v1)
-
-### 摘要
-We develop a theoretical framework for using controlled strain gradients to create interfaces at which the frustration between competing electronic states stabilizes order absent from the surrounding bulk. While uniform strain often selects between symmetry-related electronic states, strain gradients with a sign-changing strain field force an interpolation between them within a single crystal. When strain couples to a bilinear of a multi-component order parameter, the interpolation between strain-selected domains can activate additional ordering channels near the strain-neutral plane. For stripe magnetism, we obtain localized double-Q textures with charge-order or spin-vorticity order, depending on the relative spin orientation. For two-component nematic superconductors, the two-dimensional interface can spontaneously break time-reversal symmetry while both bulk domains remain time-reversal symmetric. We identify distinct mechanisms in tetragonal and trigonal crystals, including a separate interfacial axial-ordering transition in the trigonal case. Piezomagnetic coupling extends the same principle to altermagnets, where a magnetic field converts the strain profile into a conjugate field for magnetic order. These results establish the concept of gradient quantum matter, in which bending-induced strain gradients create two-dimensional interfaces that support new states of two-dimensional order.
 
 ---
 
