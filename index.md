@@ -5,12 +5,34 @@ title: 交错磁论文
 
 # 凝聚态物理-交错磁(Altermagnetic)相关论文
 
-> 检索时间范围：**2026-11-29 至 2026-12-29**
-> 数据检索到 **31** 篇相关论文，按提交时间降序排列
+> 检索时间范围：**2026-12-01 至 2026-12-31**
+> 数据检索到 **33** 篇相关论文，按提交时间降序排列
 
 ---
 
-## 1. Ubiquitous domain-wall magnetization in altermagnets
+## 1. Cubanite CuFe${}\_2$S${}\_3$: An earth-abundant altermagnet candidate with magnetic order at room temperature
+
+- **提交日期**：2026-12-30
+- **作者**：Tomas Rojas, Ruhi Thorat
+- **arXiv链接**：[http://arxiv.org/abs/2612.47669v1](http://arxiv.org/abs/2612.47669v1)
+
+### 摘要
+Altermagnets have no net magnetization in the absence of spin-orbit coupling, yet their electronic bands are split by spin. We show with a symmetry analysis and density functional calculations that the mineral cubanite, CuFe${}\_2$S${}\_3$, which consists of abundant elements and is antiferromagnetic at room temperature, is a candidate $d$-wave altermagnet with a band gap. Its Fe atoms form pairs with parallel spins. The up and down pairs are related by a mirror plane and by a glide plane, but not by an inversion or a translation. The splitting is therefore odd in $k\_a$ and in $k\_b$ and vanishes on the planes $k\_a=0$ and $k\_b=0$ and on the zone faces normal to $a$ and $b$. One published band path lies entirely on these planes, which explains why its bands were described as spin-degenerate. Along our band path, the splitting reaches 190 meV within 1 eV of the band edges in the measured structure with PBE+$U$. This largest value varies between 128 and 249 meV with the Hubbard $U$; at the k point where it is 190 meV, the HSE06 hybrid functional gives 165 meV. With $U=6$ eV on Fe and 8 eV on Cu, but not with HSE06 at the same atomic positions, two distorted structures of nearly equal energy lie below the undistorted one; without spin-orbit coupling they keep the splitting and its nodal planes. In the measured structure, spin-orbit coupling, calculated with LDA+$U$, changes the largest splitting by less than 10 meV and lifts the degeneracy on the nodal planes through $Γ$, where the spin component along the Néel vector still vanishes. The spins prefer the $a$ axis, and a weak net moment appears along $b$, as found by neutron diffraction, although its calculated size is too large.
+
+---
+
+## 2. Electronic and magnonic nematic director in mirrorless $C\_4$ altermagnets
+
+- **提交日期**：2026-12-28
+- **作者**：Sarbajit Mazumdar, Matteo Dürrnagel, Jonas Issing, Jannis Seufert, Tobias Müller, Lennart Klebl, Ronny Thomale, Michael Klett
+- **arXiv链接**：[http://arxiv.org/abs/2612.45355v1](http://arxiv.org/abs/2612.45355v1)
+
+### 摘要
+Crystalline mirror or glide lines pin the nodes of the spin splitting in typical $d$-wave altermagnets, and thereby fix their $d\_{xy}$ or $d\_{x^2-y^2}$ nodal structure. In mirrorless $C\_4$ altermagnets, the carrier density controls, at fixed magnetic order, the relative weight of the coexisting $d\_{xy}$ and $d\_{x^2-y^2}$ harmonics at the Fermi level, characterized by a nematic director whose formalism also applies to chiral magnons in the insulating phase. From first-principles studies, Hollandite $α$-MnO${}\_2$ in the C2 antiferromagnetic configuration suggests itself as a material candidate where mirrorless $d$-wave altermagnetism is realized.
+
+---
+
+## 3. Ubiquitous domain-wall magnetization in altermagnets
 
 - **提交日期**：2026-12-24
 - **作者**：Jannik Gondolf, Mercè Roig, Andreas Kreisel, Daniel F. Agterberg, Brian M. Andersen
@@ -21,7 +43,7 @@ Altermagnets unite the vanishing net magnetization of antiferromagnets with the 
 
 ---
 
-## 2. Spin waves, spin-lattice coupling and chirality in altermagnetic MnTe
+## 4. Spin waves, spin-lattice coupling and chirality in altermagnetic MnTe
 
 - **提交日期**：2026-12-24
 - **作者**：Garima, Thomas P. Devereaux, Rudi Hackl, Daniel Jost, Sonia Deswal, Myrsini Kaitatzi, Eder G. Lomeli, Klára Uhlířová, Helena Reichlová, Jochen Geck, Bernd Büchner, Thomas U. Böhm
@@ -32,7 +54,7 @@ Altermagnetic $α$-MnTe is studied by polarization-resolved Raman scattering exp
 
 ---
 
-## 3. Fractional-power magnon damping in altermagnetic Fermi liquids
+## 5. Fractional-power magnon damping in altermagnetic Fermi liquids
 
 - **提交日期**：2026-12-24
 - **作者**：Kosuke Nogaki
@@ -43,7 +65,7 @@ On the Fermi surface of an altermagnetic Fermi liquid, the spin splitting vanish
 
 ---
 
-## 4. Symmetry lowering controls the Kerr response in altermagnetic V${}\_{1/3}$NbS${}\_2$
+## 6. Symmetry lowering controls the Kerr response in altermagnetic V${}\_{1/3}$NbS${}\_2$
 
 - **提交日期**：2026-12-24
 - **作者**：Shannon S. Fender, Dingbin Huang, Matthias D. Frontzek, Joseph Orenstein, D. Kwabena Bediako, James G. Analytis, Ariana Ray
@@ -54,7 +76,7 @@ The symmetry landscape of altermagnets gives rise to spin-split electronic struc
 
 ---
 
-## 5. Weak pairing from altermagnetic spin fluctuations in compressed MnB${}\_4$
+## 7. Weak pairing from altermagnetic spin fluctuations in compressed MnB${}\_4$
 
 - **提交日期**：2026-12-24
 - **作者**：Shiya Chen, Yang Sun, Vladimir Antropov
@@ -65,7 +87,7 @@ Superconductivity of MnB${}\_4$ under pressure, and a possible superconducting s
 
 ---
 
-## 6. Nonlinear Competition between Ferromagnetic and Altermagnetic orders in Itinerant Multiorbital Systems
+## 8. Nonlinear Competition between Ferromagnetic and Altermagnetic orders in Itinerant Multiorbital Systems
 
 - **提交日期**：2026-12-23
 - **作者**：Yu-Li Lee, Yu-Wen Lee
@@ -76,7 +98,7 @@ We investigate the nonlinear competition between uniform ferromagnetic and orbit
 
 ---
 
-## 7. Symmetry-dependent nonlinear optical response of altermagnetic superconductors
+## 9. Symmetry-dependent nonlinear optical response of altermagnetic superconductors
 
 - **提交日期**：2026-12-21
 - **作者**：Debamalya Dutta, Sudeep Kumar Ghosh, Abhisek Samanta
@@ -87,7 +109,7 @@ Altermagnetism combines momentum-dependent spin splitting with zero net magnetiz
 
 ---
 
-## 8. Magnetic interactions and spin-flop transition in LiFeP${}\_2$O${}\_7$
+## 10. Magnetic interactions and spin-flop transition in LiFeP${}\_2$O${}\_7$
 
 - **提交日期**：2026-12-18
 - **作者**：N. D. Andriushin, S. M. Avdoshenko, J. Ollivier, Y. Kuk, P. S. Halasyamani, D. C. Peets, D. S. Inosov
@@ -98,7 +120,7 @@ The diphosphate LiFeP${}\_2$O${}\_7$, which has potential Li-ion battery applica
 
 ---
 
-## 9. Effects of Orbital Order and Structural Distortions on the Electronic Properties of Altermagnetic CaCrO${}\_3$
+## 11. Effects of Orbital Order and Structural Distortions on the Electronic Properties of Altermagnetic CaCrO${}\_3$
 
 - **提交日期**：2026-12-17
 - **作者**：Alejandro González Pacheco, Maxime Braun, Andrés Cano, Quintin N. Meier
@@ -109,7 +131,7 @@ CaCrO${}\_3$ is a nominal $d^2$ altermagnetic perovskite with $Pnma$ symmetry. I
 
 ---
 
-## 10. Disorder-induced altermagnetism in quantum paramagnets
+## 12. Disorder-induced altermagnetism in quantum paramagnets
 
 - **提交日期**：2026-12-16
 - **作者**：Urban F. P. Seifert, Matthias Vojta
@@ -120,7 +142,7 @@ Altermagnets are collinearly ordered magnets with vanishing total moment which f
 
 ---
 
-## 11. Continuously Tunable Spin Supercurrents through Magnetic Symmetry Breaking in Compensated Magnets
+## 13. Continuously Tunable Spin Supercurrents through Magnetic Symmetry Breaking in Compensated Magnets
 
 - **提交日期**：2026-12-16
 - **作者**：Tong Zou, Song-Bo Zhang, Qihang Liu
@@ -131,7 +153,7 @@ The interplay between superconductivity and spin-split bands in compensated magn
 
 ---
 
-## 12. Steady state of bias-driven correlated altermagnets
+## 14. Steady state of bias-driven correlated altermagnets
 
 - **提交日期**：2026-12-15
 - **作者**：Sebastian Alois Fuchs, Enrico Arrigoni, Tommaso Maria Mazzocchi
@@ -142,7 +164,7 @@ Altermagnets combine a vanishing net magnetization with a momentum-dependent, no
 
 ---
 
-## 13. Vortex fractionalization in altermagnetic superconductors
+## 15. Vortex fractionalization in altermagnetic superconductors
 
 - **提交日期**：2026-12-14
 - **作者**：M. Franz
@@ -153,7 +175,7 @@ Half-quantum vortices are fractional topological defects of multicomponent super
 
 ---
 
-## 14. From Altermagnetic Multipoles to Charge and Pairing Order
+## 16. From Altermagnetic Multipoles to Charge and Pairing Order
 
 - **提交日期**：2026-12-14
 - **作者**：Ludovica Zullo, Kirill Parshukov, Andreas P. Schnyder, Giorgio Sangiovanni, Lorenzo Del Re
@@ -164,7 +186,7 @@ Altermagnets exhibit a hierarchy of primary Néel order and secondary magnetic o
 
 ---
 
-## 15. CrB4: An Ambient-Pressure Candidate for Unconventional Superconductivity Promoted by Altermagnetic Spin Fluctuations
+## 17. CrB4: An Ambient-Pressure Candidate for Unconventional Superconductivity Promoted by Altermagnetic Spin Fluctuations
 
 - **提交日期**：2026-12-14
 - **作者**：Shu-Xiang Qiao, Peng-Jie Guo, Yi-Yan Wang, Ze-Feng Gao, Miao Gao, Zhong-Yi Lu
@@ -175,7 +197,7 @@ The search for new unconventional superconductors remains a central topic in con
 
 ---
 
-## 16. Nuclear-Magnetic Interference Identifies Altermagnets and Electronic Band Symmetry
+## 18. Nuclear-Magnetic Interference Identifies Altermagnets and Electronic Band Symmetry
 
 - **提交日期**：2026-12-13
 - **作者**：Sijie Xu, Xizhi Fu, Yuan Fang, Navid Qureshi, Han Wang, Zehao Wang, Tingjun Zhang, Yan Wu, Masaaki Matsuda, Chenyang Jiang, Qimiao Si, Junwei Liu, Pengcheng Dai, Tong Chen
@@ -186,7 +208,7 @@ Altermagnets are compensated collinear magnets whose opposite-spin sublattices a
 
 ---
 
-## 17. Microscopic mechanism for itinerant altermagnetism
+## 19. Microscopic mechanism for itinerant altermagnetism
 
 - **提交日期**：2026-12-12
 - **作者**：Qiong Qin, Congjun Wu
@@ -197,7 +219,7 @@ Motivated by recent experimental studies of the altermagnetic metal AV${}\_2$Se$
 
 ---
 
-## 18. Long-lived spin demons in layered altermagnetic metals
+## 20. Long-lived spin demons in layered altermagnetic metals
 
 - **提交日期**：2026-12-11
 - **作者**：Hui Hu, Xia-Ji Liu
@@ -208,7 +230,7 @@ We predict long-lived spin collective excitations, namely spin demons, in a laye
 
 ---
 
-## 19. Magnetocrystalline anisotropy and Néel vector reorientation driven by first-order spin-orbit splitting in p-type altermagnetic $α$-MnTe
+## 21. Magnetocrystalline anisotropy and Néel vector reorientation driven by first-order spin-orbit splitting in p-type altermagnetic $α$-MnTe
 
 - **提交日期**：2026-12-09
 - **作者**：Oleg Rubel, Marine Balanant, Xavier Rocquefelte
@@ -219,7 +241,7 @@ $α$-MnTe is an altermagnet with a small spontaneous anomalous Hall conductivity
 
 ---
 
-## 20. Altermagnetic Fermi superfluids at the BEC-BCS crossover
+## 22. Altermagnetic Fermi superfluids at the BEC-BCS crossover
 
 - **提交日期**：2026-12-09
 - **作者**：Xia-Ji Liu, Hui Hu
@@ -230,7 +252,7 @@ We investigate the zero-temperature phase diagram of a two-dimensional $s$-wave 
 
 ---
 
-## 21. Chirality-selective boundary modes of topological altermagnons in a Su--Schrieffer--Heeger square lattice
+## 23. Chirality-selective boundary modes of topological altermagnons in a Su--Schrieffer--Heeger square lattice
 
 - **提交日期**：2026-12-09
 - **作者**：Changhyeok Kim, Kyoung-Min Kim, Hee Chul Park
@@ -241,7 +263,7 @@ Magnons in altermagnets, or ``altermagnons,'' have chirality-split bands, so tha
 
 ---
 
-## 22. Triplet Pairing in an Altermagnetic Hubbard Model for Ultracold Atoms
+## 24. Triplet Pairing in an Altermagnetic Hubbard Model for Ultracold Atoms
 
 - **提交日期**：2026-12-09
 - **作者**：Tao Cheng, Wei-Jian Liang, Jian-Jian Miao, Wei-Qiang Chen
@@ -252,7 +274,7 @@ We study pairing in an altermagnetic Hubbard model proposed for ultracold atoms 
 
 ---
 
-## 23. Altermagnetic Spin Splitting and Anomalous Hall Responses in Rare-Earth hexagonal antimonides
+## 25. Altermagnetic Spin Splitting and Anomalous Hall Responses in Rare-Earth hexagonal antimonides
 
 - **提交日期**：2026-12-08
 - **作者**：Chanchal K. Barman, Alessio Filippetti, Fabio Bernardini
@@ -263,7 +285,7 @@ We propose the little explored class of hexagonal rare-earth antimonides as pote
 
 ---
 
-## 24. Néel-vector control of Majorana edge modes and transport in altermagnet-superconductor hybrids
+## 26. Néel-vector control of Majorana edge modes and transport in altermagnet-superconductor hybrids
 
 - **提交日期**：2026-12-07
 - **作者**：Dawid Bugajewski, Tomasz Dietl, Jakub Tworzydło
@@ -274,7 +296,7 @@ Altermagnet-superconductor hybrids are promising platforms for realizing Majoran
 
 ---
 
-## 25. Weak ferromagnetism in altermagnets with hexagonal structure
+## 27. Weak ferromagnetism in altermagnets with hexagonal structure
 
 - **提交日期**：2026-12-07
 - **作者**：Vladimir P. Mineev
@@ -285,7 +307,7 @@ The problem of arising of weak ferromagnetic state in altermagnetic materials is
 
 ---
 
-## 26. Topological defects in altermagnets in three dimensions
+## 28. Topological defects in altermagnets in three dimensions
 
 - **提交日期**：2026-12-04
 - **作者**：Ishaan U. Patel, Jeffrey C. Y. Teo
@@ -296,7 +318,7 @@ We classify topological defects in the classical Landau theory of continuous nem
 
 ---
 
-## 27. Spin-Split Weyl States, Multiband Anisotropic Magnetotransport, and Intrinsic Spin Hall Effect in Polar Antiferromagnetic GdGaSi
+## 29. Spin-Split Weyl States, Multiband Anisotropic Magnetotransport, and Intrinsic Spin Hall Effect in Polar Antiferromagnetic GdGaSi
 
 - **提交日期**：2026-12-03
 - **作者**：Manikantha Panda, Prabuddha Kant Mishra, Sonali S. Pradhan, Haribrahma Singh, Rie Y. Umetsu, Ashok Kumar Ganguli, V. Kanchana, Tapas Paramanik
@@ -307,7 +329,7 @@ Altermagnetic quantum materials offer a fertile platform for coupling broken sym
 
 ---
 
-## 28. Altermagnetically ordered vortex cores in superconductors
+## 30. Altermagnetically ordered vortex cores in superconductors
 
 - **提交日期**：2026-12-03
 - **作者**：Madhuparna Karmakar
@@ -318,7 +340,7 @@ We show that a dynamical (self-consistently determined), Ising-like Néel field 
 
 ---
 
-## 29. Octupolar magneto-optics of altermagnets: Spin conservation, spin-orbit coupling, and surfaces
+## 31. Octupolar magneto-optics of altermagnets: Spin conservation, spin-orbit coupling, and surfaces
 
 - **提交日期**：2026-12-02
 - **作者**：Shun Zhou, Fangwei Han, Qi Zhang, Shen V. Chong
@@ -329,7 +351,7 @@ The spin-splitter conductivity $Δσ$, the difference between the conductivities
 
 ---
 
-## 30. Optopiezo-anomalous Hall effect: Diagnosing altermagnets
+## 32. Optopiezo-anomalous Hall effect: Diagnosing altermagnets
 
 - **提交日期**：2026-12-01
 - **作者**：Mohsen Yarmohammadi, James K. Freericks, Jairo Sinova
@@ -340,7 +362,7 @@ Beyond ARPES, distinguishing a two-dimensional $d$-wave altermagnet from a colli
 
 ---
 
-## 31. From symmetry-preserving spin fluctuations to altermagnetism-breaking magnetic order
+## 33. From symmetry-preserving spin fluctuations to altermagnetism-breaking magnetic order
 
 - **提交日期**：2026-12-01
 - **作者**：Evgeny A. Stepanov
